@@ -13,7 +13,7 @@ if hasattr(sys.stderr, "reconfigure"):
 
 input_folder = "input"
 output_folder = "output"
-model_name = "medium"  # Options: "tiny", "base", "small", "medium", "large", "turbo"
+model_name = "turbo"  # Options: "tiny", "base", "small", "medium", "large", "turbo"
 
 device = None
 
