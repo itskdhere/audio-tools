@@ -1,3 +1,5 @@
+# Check System Status
+
 import torch
 
 if torch.cuda.is_available():
@@ -6,8 +8,8 @@ if torch.cuda.is_available():
 
 elif torch.backends.mps.is_available():
     print("GPU Available: True (MPS)")
-    ptint("Using GPU: Apple Silicon GPU (MPS)")
+    ptint("GPU Name: Apple Silicon GPU")
 
 else:
     print("GPU Available: False")
-    print("Using CPU instead.")
+    print("CPU will be used.")
